@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "canvas-event-262000",
-      "title": "SRJC Closure",
-      "start": "2026-11-26",
-      "end": null,
-      "allDay": true,
-      "location": null,
-      "description": "SRJC is closed for the holiday period. Do not assume normal shop access or recovery capacity.",
-      "type": "milestone",
-      "major": true,
-      "contextCode": "course_85001",
-      "scope": "team",
-      "subteam": null
-    },
-    {
       "id": "canvas-event-262001",
       "title": "Baja SAE Registration Deadline",
       "start": "2026-11-30",
