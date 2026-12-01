@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "canvas-event-262001",
-      "title": "Baja SAE Registration Deadline",
-      "start": "2026-11-30",
-      "end": null,
-      "allDay": true,
-      "location": null,
-      "description": "Complete and verify Baja SAE competition registration by this date.",
-      "type": "external",
-      "major": false,
-      "contextCode": "course_85001",
-      "scope": "team",
-      "subteam": null
-    },
-    {
       "id": "canvas-event-259950",
       "title": "Chassis Meeting",
       "start": "2026-12-01T01:00:00Z",
