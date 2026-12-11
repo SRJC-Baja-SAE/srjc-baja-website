@@ -1,34 +1,6 @@
 {
   "events": [
     {
-      "id": "canvas-event-262003",
-      "title": "First Drive Final Readiness Review",
-      "start": "2026-12-07",
-      "end": null,
-      "allDay": true,
-      "location": null,
-      "description": "Close the remaining punch list and confirm the as-tested configuration, site permission, driver and crew, transport, communications, emergency plan, abort criteria, and final go/no-go.",
-      "type": "milestone",
-      "major": true,
-      "contextCode": "course_85001",
-      "scope": "team",
-      "subteam": null
-    },
-    {
-      "id": "canvas-event-262582",
-      "title": "Electrical Meeting",
-      "start": "2026-12-10T01:00:00Z",
-      "end": "2026-12-10T02:00:00Z",
-      "allDay": false,
-      "location": "Lindley Center, Room 131",
-      "description": "Electrical subteam meeting. Every Wednesday at 5:00 PM in Lindley Center, Room 131.",
-      "type": "meeting",
-      "major": false,
-      "contextCode": "group_56287",
-      "scope": "subteam",
-      "subteam": "Electrical"
-    },
-    {
       "id": "canvas-event-262004",
       "title": "First Drive",
       "start": "2026-12-11",
