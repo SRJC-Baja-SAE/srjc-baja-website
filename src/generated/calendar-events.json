@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "canvas-event-262004",
-      "title": "First Drive",
-      "start": "2026-12-11",
-      "end": null,
-      "allDay": true,
-      "location": null,
-      "description": "Controlled low-speed first drive under own power with working steering, braking, and required safety functions. Perform an immediate post-drive inspection before expanding the test envelope.",
-      "type": "milestone",
-      "major": true,
-      "contextCode": "course_85001",
-      "scope": "team",
-      "subteam": null
-    },
-    {
       "id": "canvas-event-262872",
       "title": "Powertrain Meeting",
       "start": "2026-12-12T01:00:00Z",
