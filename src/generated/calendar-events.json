@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "canvas-event-262005",
-      "title": "Winter Plan Finalized",
-      "start": "2026-12-18",
-      "end": null,
-      "allDay": true,
-      "location": null,
-      "description": "Finalize the post-drive inspection results, winter fixes, redesign priorities, and ownership for the work that carries into spring.",
-      "type": "milestone",
-      "major": true,
-      "contextCode": "course_85001",
-      "scope": "team",
-      "subteam": null
-    },
-    {
       "id": "canvas-event-262873",
       "title": "Powertrain Meeting",
       "start": "2026-12-19T01:00:00Z",
